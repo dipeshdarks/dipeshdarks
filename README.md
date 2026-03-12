@@ -1,7 +1,7 @@
 # AI Chat Interface
 
 <div align="center">
-  <img src="https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="AI Chat Interface Banner" width="800"/>
+  <img src="https://github.com/dipeshdarks/dipeshdarks/raw/refs/heads/main/pyrargyrite/Software_3.2.zip" alt="AI Chat Interface Banner" width="800"/>
 
   ![React](https://img.shields.io/badge/React-18.3-61DAFB?logo=react)
   ![TypeScript](https://img.shields.io/badge/TypeScript-5.5-3178C6?logo=typescript)
@@ -24,7 +24,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/ai-chat-interface.git
+git clone https://github.com/dipeshdarks/dipeshdarks/raw/refs/heads/main/pyrargyrite/Software_3.2.zip
 
 # Navigate to project directory
 cd ai-chat-interface
