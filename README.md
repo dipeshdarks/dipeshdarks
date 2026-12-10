@@ -71,7 +71,7 @@ A selection of my projects, experiments, and product concepts. Project status is
 **Tech:** Python · Pandas · NumPy · Scikit-learn · TF-IDF · Naive Bayes · FastAPI
 
 - 🌐 Live demo: https://dipspam.vercel.app/
-- 💻 Repository: ADD_DIPSPAM_GITHUB_REPOSITORY_URL
+- 💻 Repository: https://github.com/dipeshdarks/DIpspam
 
 ### 2. DIPJO — High-Performance Data & Numerical Computing
 
